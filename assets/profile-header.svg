@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+<title id="title">Ahmad Abdullah</title><desc id="desc">AI and machine learning, cloud and data engineering, research</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#6d28d9"/></linearGradient><radialGradient id="glow"><stop offset="0" stop-color="#a78bfa" stop-opacity=".55"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="240" rx="18" fill="url(#bg)"/><circle cx="1040" cy="35" r="300" fill="url(#glow)"/><path d="M0 190 C240 140 360 250 620 190 S980 120 1200 175" fill="none" stroke="#c4b5fd" stroke-opacity=".22" stroke-width="2"/>
+<text x="70" y="108" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-size="56" font-weight="700">Ahmad Abdullah</text>
+<text x="74" y="154" fill="#e9d5ff" font-family="Arial,Helvetica,sans-serif" font-size="23">AI/ML  |  Cloud &amp; Data Engineering  |  Research</text>
+<rect x="74" y="181" width="92" height="5" rx="2.5" fill="#c4b5fd"/>
+</svg>
