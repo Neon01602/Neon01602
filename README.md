@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:7c3aed&height=200&section=header&text=Ahmad%20Abdullah&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20%7C%20Cloud%20%26%20Data%20Engineering%20%7C%20Research&descAlignY=60&descSize=17" width="100%"/>
+<img src="./assets/profile-header.svg" width="100%" alt="Ahmad Abdullah — AI/ML, Cloud and Data Engineering, Research"/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://my-portfolio-weld-eight-97.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmad-abdullah-77818738b)
@@ -261,7 +261,7 @@ News classification model combining a Transformer encoder with an MLP-Mixer. Ach
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Neon01602&theme=react-dark&area=true&hide_border=true" width="100%"/>
+<img src="https://gitshine.com/graph?username=Neon01602&theme=react-dark&area=true&hide_border=true" width="100%"/>
 
 </div>
 
