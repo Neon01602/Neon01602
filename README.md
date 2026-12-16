@@ -181,7 +181,7 @@ News classification model combining a Transformer encoder with an MLP-Mixer. Ach
 ### 👨‍💻 Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,java,c,cs,js,ts,sql" />
+<img src="https://skillicons.dev/icons?i=py,java,c,cs,js,ts&perline=6" alt="Python, Java, C, C sharp, JavaScript and TypeScript"/>\n<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
 </p>
 
 ### 🤖 AI / Machine Learning
